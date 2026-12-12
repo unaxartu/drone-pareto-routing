@@ -1,0 +1,1586 @@
+{
+ "name": "scal_N08",
+ "seed": 203,
+ "area_m": [
+  0,
+  0,
+  10000.0,
+  10000.0
+ ],
+ "nodes": [
+  {
+   "id": 0,
+   "type": "hub",
+   "x": 4672.6,
+   "y": 5273.7
+  },
+  {
+   "id": 1,
+   "type": "delivery",
+   "x": 1782.0,
+   "y": 8796.1
+  },
+  {
+   "id": 2,
+   "type": "delivery",
+   "x": 8186.6,
+   "y": 488.5
+  },
+  {
+   "id": 3,
+   "type": "delivery",
+   "x": 3360.7,
+   "y": 4370.6
+  },
+  {
+   "id": 4,
+   "type": "delivery",
+   "x": 6277.4,
+   "y": 7703.4
+  },
+  {
+   "id": 5,
+   "type": "delivery",
+   "x": 1358.5,
+   "y": 7491.2
+  },
+  {
+   "id": 6,
+   "type": "delivery",
+   "x": 6302.3,
+   "y": 1860.0
+  },
+  {
+   "id": 7,
+   "type": "delivery",
+   "x": 5132.6,
+   "y": 4353.1
+  },
+  {
+   "id": 8,
+   "type": "delivery",
+   "x": 3606.2,
+   "y": 9243.4
+  },
+  {
+   "id": 9,
+   "type": "charger",
+   "x": 8948.9,
+   "y": 1038.1
+  },
+  {
+   "id": 10,
+   "type": "charger",
+   "x": 8928.5,
+   "y": 9147.8
+  },
+  {
+   "id": 11,
+   "type": "charger",
+   "x": 869.4,
+   "y": 979.1
+  }
+ ],
+ "no_fly_zones": [
+  [
+   [
+    2205.6,
+    7596.4
+   ],
+   [
+    2305.5,
+    6416.4
+   ],
+   [
+    2627.1,
+    6182.9
+   ],
+   [
+    3427.8,
+    6102.6
+   ],
+   [
+    3952.1,
+    7070.2
+   ],
+   [
+    3362.6,
+    7756.5
+   ],
+   [
+    2962.1,
+    8082.5
+   ]
+  ],
+  [
+   [
+    1791.0,
+    1183.2
+   ],
+   [
+    1831.8,
+    902.5
+   ],
+   [
+    2384.9,
+    483.8
+   ],
+   [
+    3015.9,
+    914.1
+   ],
+   [
+    3154.1,
+    1421.8
+   ],
+   [
+    3030.7,
+    1799.6
+   ],
+   [
+    2482.0,
+    2184.5
+   ],
+   [
+    2002.1,
+    1867.3
+   ]
+  ],
+  [
+   [
+    1206.4,
+    4830.8
+   ],
+   [
+    1306.6,
+    3839.5
+   ],
+   [
+    2087.4,
+    3176.9
+   ],
+   [
+    3080.3,
+    3640.1
+   ],
+   [
+    3003.0,
+    4203.4
+   ],
+   [
+    2604.4,
+    5175.6
+   ],
+   [
+    2173.6,
+    5164.4
+   ]
+  ]
+ ],
+ "risk_zones": [
+  {
+   "x": 2089.9,
+   "y": 9134.0,
+   "radius": 659.1,
+   "intensity": 7.87,
+   "kind": "residential"
+  },
+  {
+   "x": 9019.7,
+   "y": 6929.0,
+   "radius": 1129.6,
+   "intensity": 5.24,
+   "kind": "residential"
+  },
+  {
+   "x": 6535.2,
+   "y": 5579.4,
+   "radius": 716.8,
+   "intensity": 8.73,
+   "kind": "school"
+  },
+  {
+   "x": 9185.3,
+   "y": 1087.6,
+   "radius": 1034.3,
+   "intensity": 8.67,
+   "kind": "stadium"
+  },
+  {
+   "x": 2224.1,
+   "y": 5103.8,
+   "radius": 685.1,
+   "intensity": 7.36,
+   "kind": "school"
+  },
+  {
+   "x": 7000.9,
+   "y": 4505.7,
+   "radius": 560.2,
+   "intensity": 6.57,
+   "kind": "residential"
+  },
+  {
+   "x": 8180.4,
+   "y": 6227.2,
+   "radius": 784.5,
+   "intensity": 3.6,
+   "kind": "school"
+  },
+  {
+   "x": 3061.2,
+   "y": 2565.9,
+   "radius": 865.3,
+   "intensity": 7.25,
+   "kind": "stadium"
+  }
+ ],
+ "risk_base_per_km": 0.1,
+ "wind": {
+  "vx": -5.104,
+  "vy": -2.142
+ },
+ "safety_margin_m": 40.0,
+ "drone": {
+  "airspeed": 15.0,
+  "e0_wh_per_m": 0.02,
+  "kappa": 0.6,
+  "reserve_frac": 0.15,
+  "battery_wh": 254.2
+ },
+ "edges": [
+  {
+   "from": 0,
+   "to": 1,
+   "distance": 4764.412,
+   "risk": 5.11073,
+   "battery": 89.5213,
+   "waypoints": [
+    [
+     4000.39,
+     7075.37
+    ],
+    [
+     3390.62,
+     7785.27
+    ],
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "distance": 5936.862,
+   "risk": 0.59369,
+   "battery": 124.8857,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 3,
+   "distance": 1592.693,
+   "risk": 0.15927,
+   "battery": 24.9496,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 4,
+   "distance": 2911.842,
+   "risk": 0.29118,
+   "battery": 68.9531,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "distance": 4087.163,
+   "risk": 0.40872,
+   "battery": 72.011,
+   "waypoints": [
+    [
+     2612.35,
+     6144.18
+    ],
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 0,
+   "to": 6,
+   "distance": 3782.76,
+   "risk": 0.37828,
+   "battery": 76.4599,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 7,
+   "distance": 1029.128,
+   "risk": 0.10291,
+   "battery": 20.8833,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 8,
+   "distance": 4110.441,
+   "risk": 0.41104,
+   "battery": 84.657,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 9,
+   "distance": 6018.891,
+   "risk": 8.24322,
+   "battery": 130.5807,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 10,
+   "distance": 5755.114,
+   "risk": 0.57551,
+   "battery": 139.1186,
+   "waypoints": []
+  },
+  {
+   "from": 0,
+   "to": 11,
+   "distance": 5736.542,
+   "risk": 9.7671,
+   "battery": 91.8424,
+   "waypoints": []
+  },
+  {
+   "from": 1,
+   "to": 0,
+   "distance": 4764.412,
+   "risk": 5.11073,
+   "battery": 101.0552,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ],
+    [
+     3390.62,
+     7785.27
+    ],
+    [
+     4000.39,
+     7075.37
+    ]
+   ]
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "distance": 10645.988,
+   "risk": 5.69888,
+   "battery": 224.8351,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ],
+    [
+     3390.62,
+     7785.27
+    ],
+    [
+     4000.39,
+     7075.37
+    ]
+   ]
+  },
+  {
+   "from": 1,
+   "to": 3,
+   "distance": 4750.514,
+   "risk": 5.76656,
+   "battery": 93.8729,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "distance": 4626.296,
+   "risk": 6.30539,
+   "battery": 109.0091,
+   "waypoints": []
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "distance": 1371.902,
+   "risk": 1.8301,
+   "battery": 23.4727,
+   "waypoints": []
+  },
+  {
+   "from": 1,
+   "to": 6,
+   "distance": 8519.965,
+   "risk": 3.02478,
+   "battery": 176.9709,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 1,
+   "to": 7,
+   "distance": 5789.755,
+   "risk": 5.21326,
+   "battery": 121.8627,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ],
+    [
+     3390.62,
+     7785.27
+    ],
+    [
+     4000.39,
+     7075.37
+    ]
+   ]
+  },
+  {
+   "from": 1,
+   "to": 8,
+   "distance": 1878.239,
+   "risk": 7.95824,
+   "battery": 45.7799,
+   "waypoints": []
+  },
+  {
+   "from": 1,
+   "to": 9,
+   "distance": 10647.378,
+   "risk": 13.50054,
+   "battery": 228.9173,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ],
+    [
+     3390.62,
+     7785.27
+    ]
+   ]
+  },
+  {
+   "from": 1,
+   "to": 10,
+   "distance": 7155.149,
+   "risk": 7.79086,
+   "battery": 172.8862,
+   "waypoints": []
+  },
+  {
+   "from": 1,
+   "to": 11,
+   "distance": 7876.416,
+   "risk": 2.57842,
+   "battery": 140.4068,
+   "waypoints": [
+    [
+     1163.42,
+     4858.29
+    ]
+   ]
+  },
+  {
+   "from": 2,
+   "to": 0,
+   "distance": 5936.862,
+   "risk": 0.59369,
+   "battery": 112.5888,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "distance": 10645.988,
+   "risk": 5.69888,
+   "battery": 201.0044,
+   "waypoints": [
+    [
+     4000.39,
+     7075.37
+    ],
+    [
+     3390.62,
+     7785.27
+    ],
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "distance": 6193.546,
+   "risk": 0.61935,
+   "battery": 110.8182,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "distance": 7463.232,
+   "risk": 19.35369,
+   "battery": 153.8324,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "distance": 9786.058,
+   "risk": 0.97861,
+   "battery": 179.8405,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 2,
+   "to": 6,
+   "distance": 2330.579,
+   "risk": 0.23306,
+   "battery": 41.2678,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 7,
+   "distance": 4925.652,
+   "risk": 0.49257,
+   "battery": 92.6653,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 8,
+   "distance": 9880.705,
+   "risk": 0.98807,
+   "battery": 193.9138,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 9,
+   "distance": 939.767,
+   "risk": 7.1074,
+   "battery": 22.8498,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 10,
+   "distance": 8691.024,
+   "risk": 24.04526,
+   "battery": 191.6884,
+   "waypoints": []
+  },
+  {
+   "from": 2,
+   "to": 11,
+   "distance": 7412.386,
+   "risk": 0.74124,
+   "battery": 119.2108,
+   "waypoints": [
+    [
+     2383.68,
+     434.55
+    ]
+   ]
+  },
+  {
+   "from": 3,
+   "to": 0,
+   "distance": 1592.693,
+   "risk": 0.15927,
+   "battery": 38.7582,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 1,
+   "distance": 4750.514,
+   "risk": 5.76656,
+   "battery": 96.1477,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 3,
+   "to": 2,
+   "distance": 6193.546,
+   "risk": 0.61935,
+   "battery": 136.9237,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "distance": 4428.848,
+   "risk": 0.44288,
+   "battery": 106.1975,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 5,
+   "distance": 3707.688,
+   "risk": 6.16584,
+   "battery": 71.3258,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 6,
+   "distance": 3867.315,
+   "risk": 0.38673,
+   "battery": 85.0553,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 7,
+   "distance": 1771.986,
+   "risk": 0.1772,
+   "battery": 42.6448,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 8,
+   "distance": 4982.961,
+   "risk": 0.4983,
+   "battery": 109.0117,
+   "waypoints": [
+    [
+     4000.39,
+     7075.37
+    ]
+   ]
+  },
+  {
+   "from": 3,
+   "to": 9,
+   "distance": 6506.423,
+   "risk": 7.96461,
+   "battery": 147.2356,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 10,
+   "distance": 7336.35,
+   "risk": 0.73364,
+   "battery": 177.6477,
+   "waypoints": []
+  },
+  {
+   "from": 3,
+   "to": 11,
+   "distance": 4260.13,
+   "risk": 8.95112,
+   "battery": 69.2184,
+   "waypoints": [
+    [
+     3123.94,
+     3616.32
+    ]
+   ]
+  },
+  {
+   "from": 4,
+   "to": 0,
+   "distance": 2911.842,
+   "risk": 0.29118,
+   "battery": 47.5206,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 1,
+   "distance": 4626.296,
+   "risk": 6.30539,
+   "battery": 76.0428,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 2,
+   "distance": 7463.232,
+   "risk": 19.35369,
+   "battery": 144.6968,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "distance": 4428.848,
+   "risk": 0.44288,
+   "battery": 70.9564,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "distance": 5069.52,
+   "risk": 0.50695,
+   "battery": 80.9419,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 4,
+   "to": 6,
+   "distance": 5843.453,
+   "risk": 12.32192,
+   "battery": 106.9575,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 7,
+   "distance": 3540.491,
+   "risk": 0.35405,
+   "battery": 60.3943,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 8,
+   "distance": 3083.328,
+   "risk": 0.30833,
+   "battery": 53.3985,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 9,
+   "distance": 7180.748,
+   "risk": 19.88767,
+   "battery": 143.1016,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 10,
+   "distance": 3019.043,
+   "risk": 0.3019,
+   "battery": 73.681,
+   "waypoints": []
+  },
+  {
+   "from": 4,
+   "to": 11,
+   "distance": 8631.786,
+   "risk": 9.38829,
+   "battery": 139.031,
+   "waypoints": [
+    [
+     3123.94,
+     3616.32
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 0,
+   "distance": 4087.163,
+   "risk": 0.40872,
+   "battery": 91.4755,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ],
+    [
+     2612.35,
+     6144.18
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 1,
+   "distance": 1371.902,
+   "risk": 1.8301,
+   "battery": 31.4034,
+   "waypoints": []
+  },
+  {
+   "from": 5,
+   "to": 2,
+   "distance": 9786.058,
+   "risk": 0.97861,
+   "battery": 211.6018,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "distance": 3707.688,
+   "risk": 6.16584,
+   "battery": 76.9817,
+   "waypoints": []
+  },
+  {
+   "from": 5,
+   "to": 4,
+   "distance": 5069.52,
+   "risk": 0.50695,
+   "battery": 121.8389,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "distance": 7493.435,
+   "risk": 0.74934,
+   "battery": 160.4056,
+   "waypoints": []
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "distance": 4942.412,
+   "risk": 0.49424,
+   "battery": 108.8812,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 8,
+   "distance": 2849.975,
+   "risk": 0.285,
+   "battery": 69.1799,
+   "waypoints": []
+  },
+  {
+   "from": 5,
+   "to": 9,
+   "distance": 9987.862,
+   "risk": 8.4885,
+   "battery": 219.6923,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 10,
+   "distance": 7778.953,
+   "risk": 0.7779,
+   "battery": 189.3276,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 11,
+   "distance": 6530.441,
+   "risk": 0.65304,
+   "battery": 117.4526,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 0,
+   "distance": 3782.76,
+   "risk": 0.37828,
+   "battery": 74.8505,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 1,
+   "distance": 8519.965,
+   "risk": 3.02478,
+   "battery": 163.8277,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 6,
+   "to": 2,
+   "distance": 2330.579,
+   "risk": 0.23306,
+   "battery": 51.9554,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 3,
+   "distance": 3867.315,
+   "risk": 0.38673,
+   "battery": 69.6373,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 4,
+   "distance": 5843.453,
+   "risk": 12.32192,
+   "battery": 126.7806,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 5,
+   "distance": 7493.435,
+   "risk": 0.74934,
+   "battery": 139.3318,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "distance": 2753.86,
+   "risk": 0.27539,
+   "battery": 54.5733,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 8,
+   "distance": 7860.251,
+   "risk": 0.78603,
+   "battery": 158.8485,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 9,
+   "distance": 2771.283,
+   "risk": 7.35648,
+   "battery": 64.8239,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 10,
+   "distance": 7746.545,
+   "risk": 20.62465,
+   "battery": 178.1426,
+   "waypoints": []
+  },
+  {
+   "from": 6,
+   "to": 11,
+   "distance": 5779.045,
+   "risk": 0.5779,
+   "battery": 91.8878,
+   "waypoints": [
+    [
+     2383.68,
+     434.55
+    ]
+   ]
+  },
+  {
+   "from": 7,
+   "to": 0,
+   "distance": 1029.128,
+   "risk": 0.10291,
+   "battery": 20.2818,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 1,
+   "distance": 5789.755,
+   "risk": 5.21326,
+   "battery": 109.7275,
+   "waypoints": [
+    [
+     4000.39,
+     7075.37
+    ],
+    [
+     3390.62,
+     7785.27
+    ],
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 7,
+   "to": 2,
+   "distance": 4925.652,
+   "risk": 0.49257,
+   "battery": 104.3608,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 3,
+   "distance": 1771.986,
+   "risk": 0.1772,
+   "battery": 28.2347,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 4,
+   "distance": 3540.491,
+   "risk": 0.35405,
+   "battery": 81.2253,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 5,
+   "distance": 4942.412,
+   "risk": 0.49424,
+   "battery": 88.8153,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 7,
+   "to": 6,
+   "distance": 2753.86,
+   "risk": 0.27539,
+   "battery": 55.5811,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "distance": 5122.981,
+   "risk": 0.5123,
+   "battery": 104.607,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 9,
+   "distance": 5055.034,
+   "risk": 8.05047,
+   "battery": 111.0028,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 10,
+   "distance": 6115.391,
+   "risk": 11.64333,
+   "battery": 146.0234,
+   "waypoints": []
+  },
+  {
+   "from": 7,
+   "to": 11,
+   "distance": 5436.796,
+   "risk": 12.97741,
+   "battery": 85.5467,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 0,
+   "distance": 4110.441,
+   "risk": 0.41104,
+   "battery": 79.7607,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 1,
+   "distance": 1878.239,
+   "risk": 7.95824,
+   "battery": 29.3497,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 2,
+   "distance": 9880.705,
+   "risk": 0.98807,
+   "battery": 201.3144,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 3,
+   "distance": 4982.961,
+   "risk": 0.4983,
+   "battery": 90.3068,
+   "waypoints": [
+    [
+     4000.39,
+     7075.37
+    ]
+   ]
+  },
+  {
+   "from": 8,
+   "to": 4,
+   "distance": 3083.328,
+   "risk": 0.30833,
+   "battery": 69.9347,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 5,
+   "distance": 2849.975,
+   "risk": 0.285,
+   "battery": 44.8191,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 6,
+   "distance": 7860.251,
+   "risk": 0.78603,
+   "battery": 155.5615,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 7,
+   "distance": 5122.981,
+   "risk": 0.5123,
+   "battery": 100.3122,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "distance": 9791.394,
+   "risk": 25.16223,
+   "battery": 203.5826,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 10,
+   "distance": 5323.159,
+   "risk": 0.53232,
+   "battery": 128.0314,
+   "waypoints": []
+  },
+  {
+   "from": 8,
+   "to": 11,
+   "distance": 8998.709,
+   "risk": 0.89987,
+   "battery": 154.6376,
+   "waypoints": [
+    [
+     2163.71,
+     7617.03
+    ],
+    [
+     1163.42,
+     4858.29
+    ]
+   ]
+  },
+  {
+   "from": 9,
+   "to": 0,
+   "distance": 6018.891,
+   "risk": 8.24322,
+   "battery": 110.175,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 1,
+   "distance": 10647.378,
+   "risk": 13.50054,
+   "battery": 196.9778,
+   "waypoints": [
+    [
+     3390.62,
+     7785.27
+    ],
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 9,
+   "to": 2,
+   "distance": 939.767,
+   "risk": 7.1074,
+   "battery": 14.7409,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 3,
+   "distance": 6506.423,
+   "risk": 7.96461,
+   "battery": 113.0213,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 4,
+   "distance": 7180.748,
+   "risk": 19.88767,
+   "battery": 144.1283,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 5,
+   "distance": 9987.862,
+   "risk": 8.4885,
+   "battery": 179.8222,
+   "waypoints": [
+    [
+     2267.19,
+     6394.79
+    ]
+   ]
+  },
+  {
+   "from": 9,
+   "to": 6,
+   "distance": 2771.283,
+   "risk": 7.35648,
+   "battery": 46.0275,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 7,
+   "distance": 5055.034,
+   "risk": 8.05047,
+   "battery": 91.1986,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 8,
+   "distance": 9791.394,
+   "risk": 25.16223,
+   "battery": 188.0732,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "distance": 8109.726,
+   "risk": 23.29189,
+   "battery": 176.008,
+   "waypoints": []
+  },
+  {
+   "from": 9,
+   "to": 11,
+   "distance": 8202.119,
+   "risk": 7.70412,
+   "battery": 130.9511,
+   "waypoints": [
+    [
+     2383.68,
+     434.55
+    ]
+   ]
+  },
+  {
+   "from": 10,
+   "to": 0,
+   "distance": 5755.114,
+   "risk": 0.57551,
+   "battery": 91.0859,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 1,
+   "distance": 7155.149,
+   "risk": 7.79086,
+   "battery": 113.3197,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 2,
+   "distance": 8691.024,
+   "risk": 24.04526,
+   "battery": 155.9526,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 3,
+   "distance": 7336.35,
+   "risk": 0.73364,
+   "battery": 115.8064,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 4,
+   "distance": 3019.043,
+   "risk": 0.3019,
+   "battery": 47.0808,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 5,
+   "distance": 7778.953,
+   "risk": 0.7779,
+   "battery": 121.8305,
+   "waypoints": [
+    [
+     2964.87,
+     8131.82
+    ]
+   ]
+  },
+  {
+   "from": 10,
+   "to": 6,
+   "distance": 7746.545,
+   "risk": 20.62465,
+   "battery": 131.7192,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 7,
+   "distance": 6115.391,
+   "risk": 11.64333,
+   "battery": 98.5922,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 8,
+   "distance": 5323.159,
+   "risk": 0.53232,
+   "battery": 84.895,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 9,
+   "distance": 8109.726,
+   "risk": 23.29189,
+   "battery": 148.381,
+   "waypoints": []
+  },
+  {
+   "from": 10,
+   "to": 11,
+   "distance": 11475.049,
+   "risk": 11.90075,
+   "battery": 182.5962,
+   "waypoints": []
+  },
+  {
+   "from": 11,
+   "to": 0,
+   "distance": 5736.542,
+   "risk": 9.7671,
+   "battery": 137.6193,
+   "waypoints": []
+  },
+  {
+   "from": 11,
+   "to": 1,
+   "distance": 7876.416,
+   "risk": 2.57842,
+   "battery": 174.6499,
+   "waypoints": [
+    [
+     1163.42,
+     4858.29
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 2,
+   "distance": 7412.386,
+   "risk": 0.74124,
+   "battery": 177.2846,
+   "waypoints": [
+    [
+     2383.68,
+     434.55
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 3,
+   "distance": 4260.13,
+   "risk": 8.95112,
+   "battery": 101.1867,
+   "waypoints": [
+    [
+     3123.94,
+     3616.32
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 4,
+   "distance": 8631.786,
+   "risk": 9.38829,
+   "battery": 206.2404,
+   "waypoints": [
+    [
+     3123.94,
+     3616.32
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 5,
+   "distance": 6530.441,
+   "risk": 0.65304,
+   "battery": 143.7651,
+   "waypoints": []
+  },
+  {
+   "from": 11,
+   "to": 6,
+   "distance": 5779.045,
+   "risk": 0.5779,
+   "battery": 139.274,
+   "waypoints": [
+    [
+     2383.68,
+     434.55
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 7,
+   "distance": 5436.796,
+   "risk": 12.97741,
+   "battery": 131.9251,
+   "waypoints": []
+  },
+  {
+   "from": 11,
+   "to": 8,
+   "distance": 8998.709,
+   "risk": 0.89987,
+   "battery": 205.3108,
+   "waypoints": [
+    [
+     1163.42,
+     4858.29
+    ],
+    [
+     2163.71,
+     7617.03
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 9,
+   "distance": 8202.119,
+   "risk": 7.70412,
+   "battery": 197.1337,
+   "waypoints": [
+    [
+     2383.68,
+     434.55
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 10,
+   "distance": 11475.049,
+   "risk": 11.90075,
+   "battery": 276.4058,
+   "waypoints": []
+  }
+ ],
+ "meta": {
+  "visibility_waypoints": 22,
+  "feasibility_min_wh": 190.58,
+  "nn_tour_energy_wh": 539.06
+ }
+}

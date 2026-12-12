@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+results/raw_quick/
+results/demo_*.json
+results/solve_*.json
+docs/*.aux
+docs/*.log
+docs/*.fls
+docs/*.fdb_latexmk
+docs/*.out
+docs/
